@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+# Local secrets
+config.py
+.env
+
+# Local data
+users.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
